@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /static/
+Disallow: /*?
+Disallow: /admin
+
+Sitemap: https://repertuarium.pl/sitemap.xml
